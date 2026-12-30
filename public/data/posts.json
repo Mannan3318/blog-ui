@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with Cybersecurity",
+    "category": "Cybersecurity",
+    "author": "Mannan Mehirchandani",
+    "date": "December 24, 2026",
+    "readTime": "5 min read",
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1000",
+    "description": "Explore the fundamentals of cybersecurity and learn how to protect digital systems.",
+    "content": "Cybersecurity is the practice of protecting systems, networks and data from digital attacks. As technology continues to evolve, cybersecurity has become an essential skill. Beginners should focus on networking, operating systems, encryption and common security threats. Understanding these fundamentals provides a strong foundation for learning ethical hacking and defensive security."
+  },
+  {
+    "id": 2,
+    "title": "Understanding Artificial Intelligence",
+    "category": "Artificial Intelligence",
+    "author": "Rahul Sharma",
+    "date": "December 25, 2026",
+    "readTime": "6 min read",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1000",
+    "description": "Discover how artificial intelligence is transforming modern technology.",
+    "content": "Artificial intelligence enables machines to perform tasks that traditionally require human intelligence. Machine learning, natural language processing and computer vision are important areas of AI. From healthcare to education, AI is helping organizations automate tasks and improve decision-making."
+  },
+  {
+    "id": 3,
+    "title": "Building Modern Websites with React",
+    "category": "Web Development",
+    "author": "Priya Patel",
+    "date": "December 26, 2026",
+    "readTime": "7 min read",
+    "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=1000",
+    "description": "Learn how React simplifies the development of interactive web applications.",
+    "content": "React is a JavaScript library used to build interactive user interfaces. Its component-based architecture allows developers to create reusable UI elements. Concepts such as props, state, hooks and routing help developers build scalable applications with better code organization."
+  },
+  {
+    "id": 4,
+    "title": "SQL and Relational Database Design",
+    "category": "Databases",
+    "author": "Mannan Mehirchandani",
+    "date": "December 27, 2026",
+    "readTime": "5 min read",
+    "image": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=1000",
+    "description": "Understand database relationships, SQL queries and efficient data management.",
+    "content": "Relational databases organize information into tables connected through relationships. Primary keys uniquely identify records, while foreign keys establish connections between tables. SQL allows developers to create, retrieve, update and delete records. Proper database design improves data consistency and maintainability."
+  },
+  {
+    "id": 5,
+    "title": "The Power of Python Programming",
+    "category": "Programming",
+    "author": "Arjun Verma",
+    "date": "December 28, 2026",
+    "readTime": "4 min read",
+    "image": "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=1000",
+    "description": "Explore why Python is one of the most versatile programming languages.",
+    "content": "Python is a popular programming language known for its simplicity and readability. It is widely used in automation, web development, data science and artificial intelligence. Its extensive ecosystem of libraries makes it suitable for both beginners and experienced developers."
+  },
+  {
+    "id": 6,
+    "title": "Building REST APIs with Node.js",
+    "category": "Web Development",
+    "author": "Mannan Mehirchandani",
+    "date": "December 29, 2026",
+    "readTime": "8 min read",
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1000",
+    "description": "Discover how Node.js and Express power modern backend applications.",
+    "content": "Node.js allows developers to execute JavaScript outside the browser. Express simplifies backend development by providing routing and middleware features. REST APIs allow frontend applications to communicate with servers using HTTP methods such as GET, POST, PUT and DELETE."
+  }
+]
